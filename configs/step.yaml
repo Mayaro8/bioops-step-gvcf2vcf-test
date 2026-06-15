@@ -1,0 +1,6 @@
+step:
+  name: gVCF2VCF
+  tool: GATK GenotypeGVCFs
+  resources:
+    cpu: 5
+    ram_gb: 20
